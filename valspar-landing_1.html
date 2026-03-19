@@ -1,0 +1,2234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valspar Championship 2026 — Opal Sands Resort Guest Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --green-deep: #1B3A2D;
+  --green-mid: #2D5E3F;
+  --green-light: #3E7A54;
+  --teal: #00838F;
+  --teal-light: #4DB6AC;
+  --teal-pale: #B2DFDB;
+  --gold: #C9A94E;
+  --gold-light: #E8D9A0;
+  --cream: #FAF7F0;
+  --cream-warm: #F5F0E8;
+  --sand: #E8E0D0;
+  --charcoal: #2C2C2C;
+  --white: #FFFFFF;
+  --text: #333333;
+  --text-light: #6B6B6B;
+  --coral-accent: #D4715E;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+/* ─── NAVIGATION ─── */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: rgba(27, 58, 45, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201, 169, 78, 0.3);
+  transition: all 0.4s ease;
+}
+
+.nav-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-brand-icon {
+  width: 32px;
+  height: 32px;
+  background: var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.nav-brand span {
+  color: var(--white);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover { color: var(--gold); }
+
+/* ─── HERO ─── */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(160deg, var(--green-deep) 0%, #142E22 40%, #0D3D3A 70%, var(--teal) 100%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 70% 30%, rgba(201,169,78,0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 80% at 20% 80%, rgba(0,131,143,0.12) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(201,169,78,0.06) 0%, transparent 70%);
+  border-radius: 50%;
+  transform: translate(20%, -20%);
+}
+
+.hero-content {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 8rem 2rem 4rem;
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.hero-text .hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(201,169,78,0.15);
+  border: 1px solid rgba(201,169,78,0.3);
+  padding: 6px 16px;
+  border-radius: 100px;
+  color: var(--gold);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  animation: fadeInUp 0.8s ease both;
+}
+
+.hero-label .dot {
+  width: 6px;
+  height: 6px;
+  background: var(--gold);
+  border-radius: 50%;
+  animation: pulse 2s ease infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 5vw, 4.2rem);
+  color: var(--white);
+  margin-bottom: 0.5rem;
+  animation: fadeInUp 0.8s ease 0.1s both;
+}
+
+.hero h1 em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.hero-subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 2rem;
+  font-weight: 400;
+  animation: fadeInUp 0.8s ease 0.2s both;
+}
+
+.hero-meta {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  animation: fadeInUp 0.8s ease 0.3s both;
+}
+
+.hero-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-meta-item .label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.4);
+  font-weight: 600;
+}
+
+.hero-meta-item .value {
+  font-size: 0.95rem;
+  color: var(--white);
+  font-weight: 500;
+}
+
+.hero-visual {
+  position: relative;
+  animation: fadeInUp 0.8s ease 0.4s both;
+}
+
+.hero-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 20px;
+  padding: 2.5rem;
+  backdrop-filter: blur(20px);
+}
+
+.hero-card h3 {
+  color: var(--gold);
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.05em;
+}
+
+.quick-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.quick-fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.quick-fact:last-child { border: none; }
+
+.quick-fact .icon {
+  width: 36px;
+  height: 36px;
+  background: rgba(201,169,78,0.12);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.quick-fact .info h4 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.quick-fact .info p {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.4;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── SECTION STYLING ─── */
+.section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+}
+
+.section-header {
+  margin-bottom: 3rem;
+}
+
+.section-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 0.5rem;
+}
+
+.section-title {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  color: var(--green-deep);
+}
+
+.section-subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.15rem;
+  color: var(--text-light);
+  margin-top: 0.5rem;
+  max-width: 640px;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--sand), transparent);
+  margin: 0;
+}
+
+/* ─── TRAFFIC & GETTING THERE ─── */
+.traffic-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.traffic-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1px solid var(--sand);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.traffic-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+
+.traffic-card.featured {
+  grid-column: span 2;
+  background: linear-gradient(135deg, var(--green-deep) 0%, var(--green-mid) 100%);
+  color: var(--white);
+  border: none;
+}
+
+.traffic-card.featured h3 { color: var(--gold); }
+.traffic-card.featured p { color: rgba(255,255,255,0.8); }
+.traffic-card.featured .tip { color: rgba(255,255,255,0.6); }
+
+.traffic-card .icon-row {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.traffic-card h3 {
+  font-size: 1.3rem;
+  color: var(--green-deep);
+  margin-bottom: 0.75rem;
+}
+
+.traffic-card p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+.traffic-card .tip {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: var(--text-light);
+  font-style: italic;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(0,0,0,0.06);
+}
+
+.traffic-card.featured .tip {
+  border-top-color: rgba(255,255,255,0.1);
+}
+
+/* ─── VIEWING SPOTS ─── */
+.spots-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.spot-card {
+  background: var(--white);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--sand);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.spot-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+
+.spot-header {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, var(--green-deep), var(--green-mid));
+  position: relative;
+}
+
+.spot-number {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.1);
+  line-height: 1;
+}
+
+.spot-header h3 {
+  color: var(--white);
+  font-size: 1.2rem;
+}
+
+.spot-header .holes {
+  color: var(--gold);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+.spot-body {
+  padding: 1.5rem;
+}
+
+.spot-body p {
+  font-size: 0.88rem;
+  color: var(--text);
+  line-height: 1.65;
+}
+
+.spot-tag {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 4px 12px;
+  background: var(--teal-pale);
+  color: var(--teal);
+  font-size: 0.72rem;
+  font-weight: 600;
+  border-radius: 100px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* ─── PLAYERS ─── */
+.players-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.player-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1px solid var(--sand);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.player-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+
+.player-card.spotlight {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 1px var(--gold);
+}
+
+.player-card.spotlight::before {
+  content: '★ TOURNAMENT FAVORITE';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: var(--gold);
+  color: var(--green-deep);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  padding: 5px;
+  text-align: center;
+}
+
+.player-card.spotlight { padding-top: 2.8rem; }
+
+.player-card.defender::before {
+  content: '🏆 DEFENDING CHAMPION';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: var(--green-deep);
+  color: var(--gold);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  padding: 5px;
+  text-align: center;
+}
+
+.player-card.defender { padding-top: 2.8rem; }
+
+.player-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.player-card h3 {
+  font-size: 1.3rem;
+  color: var(--green-deep);
+  margin-bottom: 0.25rem;
+}
+
+.player-country {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  margin-bottom: 1rem;
+}
+
+.player-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 1rem;
+}
+
+.player-stat {
+  background: var(--cream);
+  border-radius: 10px;
+  padding: 10px 8px;
+}
+
+.player-stat .stat-label {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+.player-stat .stat-value {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--green-deep);
+}
+
+/* ─── FOOD & DRINK ─── */
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.food-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1px solid var(--sand);
+  display: flex;
+  gap: 1.25rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.food-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+
+.food-icon {
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, var(--teal), var(--teal-light));
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.food-info h3 {
+  font-size: 1.15rem;
+  color: var(--green-deep);
+  margin-bottom: 0.4rem;
+}
+
+.food-info p {
+  font-size: 0.85rem;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.food-info .location-tag {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.72rem;
+  color: var(--teal);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+/* ─── ENTERTAINMENT ─── */
+.concert-banner {
+  background: linear-gradient(135deg, var(--green-deep) 0%, #0D3D3A 50%, var(--teal) 100%);
+  border-radius: 20px;
+  padding: 3rem;
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+.concert-banner::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(201,169,78,0.12), transparent 70%);
+  border-radius: 50%;
+}
+
+.concert-inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 3rem;
+  align-items: center;
+}
+
+.concert-details h3 {
+  font-size: 2rem;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.concert-details .performers {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem;
+  color: var(--white);
+  margin-bottom: 1.5rem;
+}
+
+.concert-meta {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.concert-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.concert-meta-item .label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.5);
+  font-weight: 600;
+}
+
+.concert-meta-item .val {
+  font-size: 0.95rem;
+  color: var(--white);
+  font-weight: 500;
+}
+
+.concert-badge {
+  background: rgba(201,169,78,0.15);
+  border: 1px solid rgba(201,169,78,0.3);
+  border-radius: 16px;
+  padding: 1.5rem 2rem;
+  text-align: center;
+}
+
+.concert-badge .note {
+  font-size: 0.75rem;
+  color: var(--gold);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.concert-badge .big {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--white);
+  margin: 4px 0;
+}
+
+/* ─── TV SCHEDULE ─── */
+.tv-schedule {
+  margin-top: 2rem;
+}
+
+.tv-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.tv-day {
+  background: var(--white);
+  border-radius: 14px;
+  padding: 1.5rem;
+  border: 1px solid var(--sand);
+  text-align: center;
+}
+
+.tv-day h4 {
+  font-size: 1rem;
+  color: var(--green-deep);
+  margin-bottom: 0.75rem;
+}
+
+.tv-slot {
+  font-size: 0.78rem;
+  color: var(--text);
+  padding: 6px 0;
+  border-bottom: 1px solid var(--cream);
+}
+
+.tv-slot:last-child { border: none; }
+
+.tv-slot .channel {
+  font-weight: 600;
+  color: var(--teal);
+}
+
+/* ─── BAG POLICY ─── */
+.bag-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.bag-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1px solid var(--sand);
+}
+
+.bag-card.allowed { border-top: 4px solid var(--green-light); }
+.bag-card.prohibited { border-top: 4px solid var(--coral-accent); }
+
+.bag-card h3 {
+  font-size: 1.2rem;
+  color: var(--green-deep);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bag-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bag-list li {
+  font-size: 0.85rem;
+  color: var(--text);
+  line-height: 1.5;
+  padding-left: 24px;
+  position: relative;
+}
+
+.bag-list li::before {
+  position: absolute;
+  left: 0;
+  top: 1px;
+}
+
+.bag-card.allowed .bag-list li::before {
+  content: '✓';
+  color: var(--green-light);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.bag-card.prohibited .bag-list li::before {
+  content: '✕';
+  color: var(--coral-accent);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.bag-tips {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.bag-tip {
+  background: var(--white);
+  border-radius: 14px;
+  padding: 1.25rem;
+  border: 1px solid var(--sand);
+  text-align: center;
+}
+
+.bag-tip .tip-icon {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.bag-tip h4 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--green-deep);
+  margin-bottom: 0.25rem;
+}
+
+.bag-tip p {
+  font-size: 0.78rem;
+  color: var(--text-light);
+  line-height: 1.5;
+}
+
+/* ─── OPAL SANDS DINING ─── */
+.opal-section {
+  background: linear-gradient(135deg, var(--teal) 0%, #006064 50%, var(--green-deep) 100%);
+  padding: 5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.opal-section::before {
+  content: '';
+  position: absolute;
+  top: -30%;
+  left: -10%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(255,255,255,0.04), transparent 70%);
+  border-radius: 50%;
+}
+
+.opal-section .section-label { color: var(--gold-light); }
+.opal-section .section-title { color: var(--white); }
+.opal-section .section-subtitle { color: rgba(255,255,255,0.65); }
+
+.opal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.opal-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+  padding: 2rem;
+  backdrop-filter: blur(12px);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.opal-card:hover {
+  transform: translateY(-4px);
+  background: rgba(255,255,255,0.12);
+}
+
+.opal-card .card-emoji {
+  font-size: 1.8rem;
+  margin-bottom: 0.75rem;
+}
+
+.opal-card h3 {
+  font-size: 1.15rem;
+  color: var(--white);
+  margin-bottom: 0.4rem;
+}
+
+.opal-card .card-type {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.75rem;
+}
+
+.opal-card p {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.6;
+}
+
+.opal-card .card-detail {
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+  color: var(--teal-pale);
+  font-weight: 500;
+}
+
+.opal-note {
+  margin-top: 2rem;
+  text-align: center;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.opal-note strong { color: var(--gold); font-style: normal; }
+
+@media (max-width: 900px) {
+  .bag-grid { grid-template-columns: 1fr; }
+  .bag-tips { grid-template-columns: 1fr; }
+  .opal-grid { grid-template-columns: 1fr; }
+}
+
+/* ─── WEEKEND PLANNER ─── */
+.planner-section {
+  background: linear-gradient(180deg, var(--cream-warm) 0%, var(--cream) 100%);
+  border-top: 1px solid var(--sand);
+}
+
+.planner-intro {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 3rem;
+}
+
+.planner-intro p {
+  font-size: 0.95rem;
+  color: var(--text-light);
+  margin-top: 0.75rem;
+}
+
+.planner-days {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.planner-day {
+  background: var(--white);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--sand);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+.planner-day-header {
+  padding: 1.25rem 1.5rem;
+  background: var(--green-deep);
+  color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.planner-day-header h3 {
+  font-size: 1.15rem;
+  color: var(--gold);
+}
+
+.planner-day-header .date {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.6);
+}
+
+.planner-items {
+  padding: 0.75rem 1.5rem 1.5rem;
+}
+
+.planner-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--cream);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.planner-item:last-child { border: none; }
+
+.planner-item:hover { background: var(--cream); margin: 0 -1.5rem; padding-left: 1.5rem; padding-right: 1.5rem; }
+
+.planner-check {
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--sand);
+  border-radius: 6px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.planner-item.selected .planner-check {
+  background: var(--green-deep);
+  border-color: var(--green-deep);
+}
+
+.planner-item.selected .planner-check::after {
+  content: '✓';
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.planner-item-content h4 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--green-deep);
+}
+
+.planner-item-content .time {
+  font-size: 0.75rem;
+  color: var(--teal);
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.planner-item-content p {
+  font-size: 0.78rem;
+  color: var(--text-light);
+  line-height: 1.4;
+}
+
+.planner-item-content .category-tag {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 8px;
+  border-radius: 100px;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.tag-golf { background: #E8F5E9; color: #2E7D32; }
+.tag-food { background: #FFF3E0; color: #E65100; }
+.tag-entertainment { background: #F3E5F5; color: #7B1FA2; }
+.tag-hospitality { background: #E3F2FD; color: #1565C0; }
+.tag-transport { background: #ECEFF1; color: #455A64; }
+
+/* ─── MY ITINERARY SUMMARY ─── */
+.itinerary-summary {
+  margin-top: 2rem;
+  background: linear-gradient(135deg, var(--green-deep), var(--green-mid));
+  border-radius: 20px;
+  padding: 2.5rem;
+  color: var(--white);
+  display: none;
+}
+
+.itinerary-summary.visible { display: block; }
+
+.itinerary-summary h3 {
+  font-size: 1.5rem;
+  color: var(--gold);
+  margin-bottom: 1rem;
+}
+
+.itinerary-list {
+  columns: 2;
+  column-gap: 2rem;
+}
+
+.itinerary-list .itin-item {
+  font-size: 0.85rem;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  break-inside: avoid;
+  display: flex;
+  gap: 8px;
+}
+
+.itin-item .itin-day {
+  color: var(--gold);
+  font-weight: 600;
+  font-size: 0.7rem;
+  min-width: 50px;
+}
+
+.itin-item .itin-name {
+  color: rgba(255,255,255,0.9);
+}
+
+.itinerary-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-itinerary {
+  padding: 10px 24px;
+  border-radius: 100px;
+  border: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: var(--green-deep);
+}
+
+.btn-primary:hover { background: var(--gold-light); }
+
+.btn-secondary {
+  background: rgba(255,255,255,0.1);
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.btn-secondary:hover { background: rgba(255,255,255,0.15); }
+
+/* ─── QR CODE AREA ─── */
+.qr-section {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: var(--green-deep);
+  color: var(--white);
+}
+
+.qr-box {
+  width: 180px;
+  height: 180px;
+  background: var(--white);
+  border-radius: 16px;
+  margin: 1.5rem auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-light);
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 3px solid var(--gold);
+}
+
+.qr-section h3 {
+  color: var(--gold);
+  font-size: 1.5rem;
+}
+
+.qr-section p {
+  color: rgba(255,255,255,0.6);
+  font-size: 0.9rem;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* ─── FOOTER ─── */
+.footer {
+  background: var(--charcoal);
+  color: rgba(255,255,255,0.5);
+  text-align: center;
+  padding: 2.5rem 2rem;
+  font-size: 0.78rem;
+}
+
+.footer .footer-brand {
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  .hero-content { grid-template-columns: 1fr; }
+  .hero-visual { display: none; }
+  .traffic-grid { grid-template-columns: 1fr; }
+  .traffic-card.featured { grid-column: span 1; }
+  .spots-grid { grid-template-columns: 1fr; }
+  .players-grid { grid-template-columns: 1fr 1fr; }
+  .food-grid { grid-template-columns: 1fr; }
+  .tv-grid { grid-template-columns: 1fr 1fr; }
+  .planner-days { grid-template-columns: 1fr; }
+  .itinerary-list { columns: 1; }
+  .concert-inner { grid-template-columns: 1fr; }
+  .nav-links { display: none; }
+}
+
+@media (max-width: 600px) {
+  .players-grid { grid-template-columns: 1fr; }
+  .tv-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2.2rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-brand">
+      <div class="nav-brand-icon">⛳</div>
+      <span>Opal Sands Resort</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#traffic">Getting There</a></li>
+      <li><a href="#spots">Viewing Spots</a></li>
+      <li><a href="#players">Key Players</a></li>
+      <li><a href="#food">Food & Drink</a></li>
+      <li><a href="#bagpolicy">What to Bring</a></li>
+      <li><a href="#opalsands">Back at Opal Sands</a></li>
+      <li><a href="#planner">Weekend Planner</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-label"><span class="dot"></span> Live This Week — 25th Anniversary</div>
+      <h1>Valspar <em>Championship</em> 2026</h1>
+      <p class="hero-subtitle">Your concierge guide to the PGA Tour's most colorful tournament — at the legendary Copperhead Course, approximately 45 minutes to an hour from Opal Sands.</p>
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <span class="label">Dates</span>
+          <span class="value">March 19 – 22, 2026</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="label">Location</span>
+          <span class="value">Innisbrook Resort, Palm Harbor</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="label">Purse</span>
+          <span class="value">$9.1 Million</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="label">Course</span>
+          <span class="value">Par 71 · 7,352 yards</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <h3>🐍 Concierge Quick Facts</h3>
+        <div class="quick-facts">
+          <div class="quick-fact">
+            <div class="icon">🚗</div>
+            <div class="info">
+              <h4>45 Min – 1 Hour from Opal Sands</h4>
+              <p>Take Gulf-to-Bay Blvd east → US-19 north → exit Klosterman Rd. Allow extra time during peak hours — depart by 6:30 AM to beat traffic.</p>
+            </div>
+          </div>
+          <div class="quick-fact">
+            <div class="icon">🎫</div>
+            <div class="info">
+              <h4>Digital Tickets Only</h4>
+              <p>No physical tickets. Kids 15 & under free with ticketed adult.</p>
+            </div>
+          </div>
+          <div class="quick-fact">
+            <div class="icon">🎵</div>
+            <div class="info">
+              <h4>Saturday Night Concert</h4>
+              <p>Lee Brice & Tyler Hubbard — included with Saturday ticket. Lawn opens 5 PM.</p>
+            </div>
+          </div>
+          <div class="quick-fact">
+            <div class="icon">🏥</div>
+            <div class="info">
+              <h4>Heroes Get In Free</h4>
+              <p>First 500 healthcare workers & first responders with ID admitted free daily (Thu–Sun).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAFFIC & GETTING THERE -->
+<section class="section" id="traffic">
+  <div class="section-header">
+    <p class="section-label">Getting There</p>
+    <h2 class="section-title">Traffic, Parking & Transportation</h2>
+    <p class="section-subtitle">Navigate like a local — our concierge tips to get you there stress-free.</p>
+  </div>
+
+  <div class="traffic-grid">
+    <div class="traffic-card featured">
+      <div class="icon-row">🚗</div>
+      <h3>Driving from Opal Sands</h3>
+      <p>Head east on Gulf-to-Bay Blvd (SR-60) to US-19 North. Take US-19 approximately 12 miles to Klosterman Road exit, then follow signs to Innisbrook Resort. The main entrance is at Innisbrook Drive & Belcher Road. Plan for 45 minutes to an hour each way — on competition days (Thu–Sun), expect heavy congestion on US-19 and Belcher Road after 8 AM.</p>
+      <p class="tip">💡 Concierge Tip: Depart Opal Sands by 6:00 AM for morning groups, or after 2 PM to catch afternoon action with lighter traffic. Avoid Belcher Road southbound at 6:30 PM — the post-round exodus is significant.</p>
+    </div>
+
+    <div class="traffic-card">
+      <div class="icon-row">🅿️</div>
+      <h3>Parking Options</h3>
+      <p><strong>Gold Lot</strong> — On-site at Innisbrook, short walk. Opens 6:30 AM. Pre-purchase required. <strong>Sold out Thu–Sun.</strong></p>
+      <p style="margin-top:8px"><strong>Red Lot</strong> — St. Pete College Tarpon Springs. $15/day. Shuttle provided to Gate 1.</p>
+      <p style="margin-top:8px"><strong>Silver Lot</strong> — Carwise Middle School. $10/day. Shuttle to Gate 4.</p>
+      <p style="margin-top:8px"><strong>Bronze Lot</strong> — Palm Harbor Univ. High. $10/day. Sat & Sun only.</p>
+      <p class="tip">💡 Silver Lot is the best value — shorter shuttle ride and less congestion leaving.</p>
+    </div>
+
+    <div class="traffic-card">
+      <div class="icon-row">📱</div>
+      <h3>Rideshare Drop-off</h3>
+      <p>Uber/Lyft drop-off zones are available near Gate 1 and Gate 4. Expect surge pricing from 5–7 PM on Saturday (concert night). Consider scheduling a pickup time in advance or having our concierge arrange a car service.</p>
+      <p class="tip">💡 We can arrange private car service — ask the concierge desk for rates and availability.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- BEST VIEWING SPOTS -->
+<section class="section" id="spots">
+  <div class="section-header">
+    <p class="section-label">Insider Guide</p>
+    <h2 class="section-title">Best Spots on the Copperhead Course</h2>
+    <p class="section-subtitle">Where to position yourself for the most dramatic moments on one of the PGA Tour's toughest layouts.</p>
+  </div>
+
+  <div class="spots-grid">
+    <div class="spot-card">
+      <div class="spot-header">
+        <span class="spot-number">01</span>
+        <h3>The Snake Pit</h3>
+        <span class="holes">Holes 16, 17 & 18</span>
+      </div>
+      <div class="spot-body">
+        <p>The most legendary closing stretch on the PGA Tour. Three demanding holes where tournaments are won and lost. The par-3 17th with its island-like green creates edge-of-your-seat moments. Get there early — the Snake Pit bleachers fill by noon on weekends.</p>
+        <span class="spot-tag">Must-See — Peak Drama</span>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-header">
+        <span class="spot-number">02</span>
+        <h3>Famous Tate Fan Seating</h3>
+        <span class="holes">Near Hole 18</span>
+      </div>
+      <div class="spot-body">
+        <p>High-energy bleacher seating with the most electric atmosphere on the course. This is where the crowd roars are loudest as players make their final approach. Great for first-time tournament visitors who want to feel the energy.</p>
+        <span class="spot-tag">Best Atmosphere</span>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-header">
+        <span class="spot-number">03</span>
+        <h3>Hooters Owl's Nest</h3>
+        <span class="holes">12th Green & 13th Tee</span>
+      </div>
+      <div class="spot-body">
+        <p>Elevated viewing with complimentary beer, NÜTRL seltzers, and Hooters' famous wings. Decks and bleachers give front-row views of play. Separate ticket required but excellent value for groups wanting a relaxed, all-inclusive atmosphere.</p>
+        <span class="spot-tag">Best Hospitality Value</span>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-header">
+        <span class="spot-number">04</span>
+        <h3>Snake Pit Club</h3>
+        <span class="holes">Holes 16 & 17</span>
+      </div>
+      <div class="spot-body">
+        <p>Premium hospitality in the heart of the action. The Lexus Lounge and Snake Pit Club venues offer all-inclusive food, premium bar service, and the closest views of the tournament's dramatic final holes. VIP-level experience.</p>
+        <span class="spot-tag">Premium / VIP</span>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-header">
+        <span class="spot-number">05</span>
+        <h3>DEX Deck</h3>
+        <span class="holes">11th Green</span>
+      </div>
+      <div class="spot-body">
+        <p>Premier elevated seating with unmatched views of approach shots on the 11th and tee shots from the 12th. Ideal for networking and entertaining — more intimate and less chaotic than the Snake Pit venues.</p>
+        <span class="spot-tag">Networking / Corporate</span>
+      </div>
+    </div>
+
+    <div class="spot-card">
+      <div class="spot-header">
+        <span class="spot-number">06</span>
+        <h3>Family Fun Zone</h3>
+        <span class="holes">Near 8th Green</span>
+      </div>
+      <div class="spot-body">
+        <p>Games, putt-putt, and interactive activities for families. Parents can watch play on the 8th while kids stay entertained. The nearby Cabot Deck offers cheese samples and beverages. Great mid-course rest stop.</p>
+        <span class="spot-tag">Family Friendly</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- KEY PLAYERS -->
+<section class="section" id="players">
+  <div class="section-header">
+    <p class="section-label">The Field</p>
+    <h2 class="section-title">Key Players to Watch</h2>
+    <p class="section-subtitle">Six of the world's top 20 are in the field — including the defending champion and two-time major winners.</p>
+  </div>
+
+  <div class="players-grid">
+    <div class="player-card spotlight">
+      <div class="player-avatar" style="background: linear-gradient(135deg, var(--gold), #A08030);">XS</div>
+      <h3>Xander Schauffele</h3>
+      <p class="player-country">🇺🇸 United States · World #7</p>
+      <div class="player-stats">
+        <div class="player-stat">
+          <span class="stat-label">Majors</span>
+          <span class="stat-value">2</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">PGA Wins</span>
+          <span class="stat-value">9</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">Recent Form</span>
+          <span class="stat-value">T-3 Players</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">Status</span>
+          <span class="stat-value">Favorite</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="player-card defender">
+      <div class="player-avatar" style="background: linear-gradient(135deg, var(--green-deep), var(--green-mid));">VH</div>
+      <h3>Viktor Hovland</h3>
+      <p class="player-country">🇳🇴 Norway · World #18</p>
+      <div class="player-stats">
+        <div class="player-stat">
+          <span class="stat-label">Valspar Wins</span>
+          <span class="stat-value">1 (2025)</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">PGA Wins</span>
+          <span class="stat-value">7</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">'25 Final Rd</span>
+          <span class="stat-value">67 (-4)</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">Status</span>
+          <span class="stat-value">Defending</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="player-card">
+      <div class="player-avatar" style="background: linear-gradient(135deg, #1565C0, #0D47A1);">JT</div>
+      <h3>Justin Thomas</h3>
+      <p class="player-country">🇺🇸 United States · World #14</p>
+      <div class="player-stats">
+        <div class="player-stat">
+          <span class="stat-label">Majors</span>
+          <span class="stat-value">2</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">PGA Wins</span>
+          <span class="stat-value">15</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">'25 Valspar</span>
+          <span class="stat-value">2nd</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">Copperhead</span>
+          <span class="stat-value">Runner-up '25</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="player-card">
+      <div class="player-avatar" style="background: linear-gradient(135deg, #C62828, #B71C1C);">MF</div>
+      <h3>Matt Fitzpatrick</h3>
+      <p class="player-country">🇬🇧 England · World #15</p>
+      <div class="player-stats">
+        <div class="player-stat">
+          <span class="stat-label">Majors</span>
+          <span class="stat-value">1 (US Open)</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">Recent Form</span>
+          <span class="stat-value">🔥 On Fire</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">Players '26</span>
+          <span class="stat-value">2nd (-1 shot)</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">Cuts Made</span>
+          <span class="stat-value">6/6 in '26</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="player-card">
+      <div class="player-avatar" style="background: linear-gradient(135deg, #4A148C, #6A1B9A);">BK</div>
+      <h3>Brooks Koepka</h3>
+      <p class="player-country">🇺🇸 United States</p>
+      <div class="player-stats">
+        <div class="player-stat">
+          <span class="stat-label">Majors</span>
+          <span class="stat-value">5</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">Copperhead</span>
+          <span class="stat-value">T-12 ('22)</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">FL Swing</span>
+          <span class="stat-value">Strong</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">Story</span>
+          <span class="stat-value">Back on Tour</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="player-card">
+      <div class="player-avatar" style="background: linear-gradient(135deg, var(--teal), #00695C);">JS</div>
+      <h3>J.J. Spaun</h3>
+      <p class="player-country">🇺🇸 United States · World #12</p>
+      <div class="player-stats">
+        <div class="player-stat">
+          <span class="stat-label">World Rank</span>
+          <span class="stat-value">#12</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">FedEx Cup</span>
+          <span class="stat-value">Top 15</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">Season</span>
+          <span class="stat-value">Consistent</span>
+        </div>
+        <div class="player-stat">
+          <span class="stat-label">Strength</span>
+          <span class="stat-value">Ball-striking</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:2rem; text-align:center;">
+    <p style="font-size:0.85rem; color:var(--text-light); max-width:640px; margin:0 auto;">
+      <strong>Also in the field:</strong> Past champions Jordan Spieth (2015), Peter Malnati (2024), Taylor Moore (2023), Gary Woodland (2011), and FedEx Cup leader Jacob Bridgeman. The winner earns $1.638M, 500 FedEx Cup points, and a Masters invitation.
+    </p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- FOOD & DRINK -->
+<section class="section" id="food">
+  <div class="section-header">
+    <p class="section-label">On Course</p>
+    <h2 class="section-title">Food, Drinks & Hospitality</h2>
+    <p class="section-subtitle">From craft cocktails to poolside dining — the Copperhead Course is lined with culinary options.</p>
+  </div>
+
+  <div class="food-grid">
+    <div class="food-card">
+      <div class="food-icon">🍹</div>
+      <div class="food-info">
+        <h3>Casamigos Tequila Bar</h3>
+        <p>Open to the public along the 14th fairway. Tequila cocktails and margaritas available for purchase. Perfect mid-round refresh stop.</p>
+        <span class="location-tag">📍 14th Fairway — Open to All</span>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <div class="food-icon">🧀</div>
+      <div class="food-info">
+        <h3>Cabot Deck</h3>
+        <p>New location this year with up-front views of the 13th green and sightlines to the 14th tee. Complimentary cheese samples and a beverage concession to pair.</p>
+        <span class="location-tag">📍 13th Green — New Location for 2026</span>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <div class="food-icon">🍺</div>
+      <div class="food-info">
+        <h3>Michelob ULTRA Club</h3>
+        <p>Fan-favorite beer garden with public access. Full beverage selection and casual food offerings. Great energy and social atmosphere.</p>
+        <span class="location-tag">📍 Course-side — Open to All</span>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <div class="food-icon">🍷</div>
+      <div class="food-info">
+        <h3>Josh Cellars Wine Deck</h3>
+        <p>Curated wine selections in a relaxed outdoor setting. A more refined alternative to the beer-focused venues.</p>
+        <span class="location-tag">📍 Course-side — Open to All</span>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <div class="food-icon">🏖️</div>
+      <div class="food-info">
+        <h3>Frenchy's Pool Party</h3>
+        <p>Relaxed food, drinks, and fun near the 18th. A familiar Clearwater Beach name bringing their laid-back coastal vibe to the tournament.</p>
+        <span class="location-tag">📍 Near 18th — Open to All</span>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <div class="food-icon">🛋️</div>
+      <div class="food-info">
+        <h3>Publix Chillounge</h3>
+        <p>Lounge-style seating area with Publix-branded refreshments. A comfortable spot to rest and recharge between walks on the course.</p>
+        <span class="location-tag">📍 Course-side — Open to All</span>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <div class="food-icon">🥩</div>
+      <div class="food-info">
+        <h3>Packard's Steakhouse</h3>
+        <p>Innisbrook's upscale dining option named after the architect of the Copperhead Course. Ideal for a pre- or post-tournament dinner. Reservations recommended.</p>
+        <span class="location-tag">📍 Innisbrook Resort — Reservations Required</span>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <div class="food-icon">🍔</div>
+      <div class="food-info">
+        <h3>Turnberry Pub & Market Grille</h3>
+        <p>Casual resort dining at Innisbrook. Turnberry Pub is cozy and casual; Market Salamander Grille & Bar offers a wider menu. No tournament ticket required.</p>
+        <span class="location-tag">📍 Innisbrook Resort — No Ticket Needed</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ENTERTAINMENT & TV -->
+<section class="section" id="entertainment">
+  <div class="section-header">
+    <p class="section-label">Entertainment</p>
+    <h2 class="section-title">Valspar LIVE & Broadcast Schedule</h2>
+  </div>
+
+  <div class="concert-banner">
+    <div class="concert-inner">
+      <div class="concert-details">
+        <h3>Valspar LIVE Concert</h3>
+        <p class="performers">Lee Brice & Tyler Hubbard</p>
+        <p style="color:rgba(255,255,255,0.7); font-size:0.9rem; margin-bottom:1.5rem;">Presented by Chick-fil-A — two of country music's biggest names close out Saturday with a sunset concert on the Osprey Driving Range.</p>
+        <div class="concert-meta">
+          <div class="concert-meta-item">
+            <span class="label">Date</span>
+            <span class="val">Saturday, March 21</span>
+          </div>
+          <div class="concert-meta-item">
+            <span class="label">Time</span>
+            <span class="val">6:30 – 8:30 PM</span>
+          </div>
+          <div class="concert-meta-item">
+            <span class="label">Location</span>
+            <span class="val">Osprey Driving Range</span>
+          </div>
+          <div class="concert-meta-item">
+            <span class="label">Seating</span>
+            <span class="val">Lawn opens 5:00 PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="concert-badge">
+        <p class="note">Included With</p>
+        <p class="big">Saturday Ticket</p>
+        <p style="font-size:0.75rem; color:rgba(255,255,255,0.5); margin-top:4px;">No additional charge</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="tv-schedule">
+    <h3 style="font-size:1.4rem; color:var(--green-deep); margin-bottom:1.25rem;">📺 How to Watch</h3>
+    <div class="tv-grid">
+      <div class="tv-day">
+        <h4>Thursday</h4>
+        <div class="tv-slot">7:30a – 6p <span class="channel">ESPN+</span></div>
+        <div class="tv-slot">2:00p – 6p <span class="channel">Golf Channel</span></div>
+      </div>
+      <div class="tv-day">
+        <h4>Friday</h4>
+        <div class="tv-slot">7:30a – 6p <span class="channel">ESPN+</span></div>
+        <div class="tv-slot">2:00p – 6p <span class="channel">Golf Channel</span></div>
+      </div>
+      <div class="tv-day">
+        <h4>Saturday</h4>
+        <div class="tv-slot">7:30a – 6p <span class="channel">ESPN+</span></div>
+        <div class="tv-slot">1:00p – 3p <span class="channel">Golf Channel</span></div>
+        <div class="tv-slot">3:00p – 6p <span class="channel">NBC / Peacock</span></div>
+      </div>
+      <div class="tv-day">
+        <h4>Sunday</h4>
+        <div class="tv-slot">7:30a – 6p <span class="channel">ESPN+</span></div>
+        <div class="tv-slot">1:00p – 3p <span class="channel">Golf Channel</span></div>
+        <div class="tv-slot">3:00p – 6p <span class="channel">NBC / Peacock</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- WHAT TO BRING / BAG POLICY -->
+<section class="section" id="bagpolicy">
+  <div class="section-header">
+    <p class="section-label">Before You Go</p>
+    <h2 class="section-title">What to Bring & Bag Policy</h2>
+    <p class="section-subtitle">All spectators pass through magnetometers at entry. Review the official policy to save time at the gates.</p>
+  </div>
+
+  <div class="bag-grid">
+    <div class="bag-card allowed">
+      <h3>✅ Permitted Items</h3>
+      <ul class="bag-list">
+        <li>Small bags under 6" × 6" × 6" (small clutch/purse)</li>
+        <li>Clear plastic or vinyl bags up to 12" × 6" × 12"</li>
+        <li>One gallon clear resealable plastic bag (ziplock style)</li>
+        <li>Empty reusable water bottles/cups (32 oz max, must be empty at entry & exit)</li>
+        <li>Mobile phones & tablets — <strong>must be on silent</strong></li>
+        <li>Collapsible chairs (no chair bags)</li>
+        <li>Umbrellas (without sleeve)</li>
+        <li>Binoculars (without case)</li>
+        <li>Portable radio with headset</li>
+        <li>Strollers, diaper bags, baby supplies (infant must be present)</li>
+        <li>Medically necessary items (subject to search)</li>
+        <li>Cameras only during practice rounds (Tue/Wed) — lens under 6"</li>
+      </ul>
+    </div>
+
+    <div class="bag-card prohibited">
+      <h3>🚫 Prohibited Items</h3>
+      <ul class="bag-list">
+        <li>Backpacks, large purses, camera bags, or any bag over 6" × 6"</li>
+        <li>Cameras during competition rounds (Thu–Sun)</li>
+        <li>Video cameras, selfie sticks, or stabilizers (all week)</li>
+        <li>Outside food or beverages of any kind</li>
+        <li>Coolers, glass bottles, or glass cups</li>
+        <li>Computers or laptops</li>
+        <li>Lawn chairs, oversize chairs, or seat cushions</li>
+        <li>Posters, signs, or banners</li>
+        <li>Memorabilia for autographs (flags, cards, balls, photos)</li>
+        <li>Pets (except service animals)</li>
+        <li>Drones, knives, firearms, or weapons of any kind</li>
+        <li>Fireworks, laser pointers, or hoverboards</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="bag-tips">
+    <div class="bag-tip">
+      <div class="tip-icon">👜</div>
+      <h4>Best Bag Strategy</h4>
+      <p>A clear gallon ziplock bag with sunscreen, wallet, and phone is the fastest through security. Skip the purse entirely.</p>
+    </div>
+    <div class="bag-tip">
+      <div class="tip-icon">🧴</div>
+      <h4>Sun Protection</h4>
+      <p>Sunscreen stations (by TGH) are scattered around the course, but bring your own SPF 50+ and a hat. Florida sun is relentless.</p>
+    </div>
+    <div class="bag-tip">
+      <div class="tip-icon">👟</div>
+      <h4>Wear Comfortable Shoes</h4>
+      <p>The Copperhead Course has real elevation changes. Expect 4–6 miles of walking. Sneakers or golf shoes — no heels or sandals.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BACK AT OPAL SANDS — POST-TOURNAMENT DINING -->
+<section class="opal-section" id="opalsands">
+  <div class="section">
+    <div class="section-header">
+      <p class="section-label">After the Tournament</p>
+      <h2 class="section-title">Back at Opal Sands & Clearwater Beach</h2>
+      <p class="section-subtitle">Post-round dining, sunset drinks, and our favorite local spots to continue the evening.</p>
+    </div>
+
+    <div class="opal-grid">
+      <div class="opal-card">
+        <div class="card-emoji">🌅</div>
+        <h3>Caretta on the Gulf</h3>
+        <div class="card-type">Waterfront Fine Dining — Sand Key</div>
+        <p>Refined coastal cuisine with sweeping Gulf views at the Sandpearl Resort. Perfect for a celebratory dinner after a day at the tournament. Outdoor terrace seating is ideal for sunset.</p>
+        <p class="card-detail">📍 Sand Key · ~10 min from Opal Sands · Reservations recommended</p>
+      </div>
+
+      <div class="opal-card">
+        <div class="card-emoji">🥘</div>
+        <h3>Columbia on Sand Key</h3>
+        <div class="card-type">Spanish-Cuban · Historic Florida</div>
+        <p>Florida's oldest restaurant brings its legendary 1905 Salad and Cuban bread to a beautiful waterfront setting. A local institution with a festive atmosphere perfect for groups.</p>
+        <p class="card-detail">📍 Sand Key · ~10 min · Larger parties welcome</p>
+      </div>
+
+      <div class="opal-card">
+        <div class="card-emoji">🍸</div>
+        <h3>The Deep End</h3>
+        <div class="card-type">Rooftop Dining · JW Marriott Clearwater Beach</div>
+        <p>Peruvian-inspired, Japanese-accented cuisine on the 11th floor rooftop of the JW Marriott. Craft cocktails, fresh grouper, and panoramic Gulf views from an open-air poolside setting. One of Clearwater Beach's most elevated dining experiences — literally.</p>
+        <p class="card-detail">📍 691 S Gulfview Blvd, Clearwater Beach · ~5 min walk from Opal Sands · Reservations via OpenTable</p>
+      </div>
+
+      <div class="opal-card">
+        <div class="card-emoji">🦀</div>
+        <h3>Island Way Grill</h3>
+        <div class="card-type">Seafood · Island Park</div>
+        <p>Arrive by boat or car to this beloved seafood spot on Island Estates. Known for fresh grouper, stone crab, and an extensive wine list. A true Clearwater gem.</p>
+        <p class="card-detail">📍 Island Estates · ~8 min · Waterfront seating available</p>
+      </div>
+
+      <div class="opal-card">
+        <div class="card-emoji">🎣</div>
+        <h3>Bait House</h3>
+        <div class="card-type">Casual Waterfront · Old Florida</div>
+        <p>Laid-back marina vibes with fresh catch and cold beer on the Intercoastal. The no-frills counterpoint to a polished tournament day. Great for families.</p>
+        <p class="card-detail">📍 Dunedin Causeway · ~20 min · Cash & card · Outdoor only</p>
+      </div>
+
+      <div class="opal-card">
+        <div class="card-emoji">🍷</div>
+        <h3>Salty's Island Bar & Grille</h3>
+        <div class="card-type">Island Casual · Clearwater Beach</div>
+        <p>A Clearwater Beach staple featured on the Cooking Channel. Island-inspired seafood, craft cocktails, live music on the patio, and a lively atmosphere. Serves breakfast through dinner with one of the best happy hours on the beach.</p>
+        <p class="card-detail">📍 437 S Gulfview Blvd, Clearwater Beach · Walking distance from Opal Sands · Reservations available</p>
+      </div>
+    </div>
+
+    <p class="opal-note"><strong>Concierge tip:</strong> For any of these restaurants, we can place reservations and arrange transportation from the concierge desk. Just let us know your preferred evening and party size.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- INTERACTIVE WEEKEND PLANNER -->
+<section class="planner-section" id="planner">
+  <div class="section" style="padding-bottom:3rem;">
+    <div class="planner-intro">
+      <p class="section-label">Interactive</p>
+      <h2 class="section-title" style="text-align:center;">Build Your Weekend</h2>
+      <p>Select the activities that interest you to build a personalized Valspar weekend itinerary. Check off your picks and we'll compile your plan below.</p>
+    </div>
+
+    <div class="planner-days">
+
+      <!-- THURSDAY -->
+      <div class="planner-day">
+        <div class="planner-day-header">
+          <h3>Thursday — Round 1</h3>
+          <span class="date">March 19</span>
+        </div>
+        <div class="planner-items">
+          <div class="planner-item" data-day="Thu" data-name="Early Morning Arrival (Gates open ~6:30 AM)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">6:30 AM</span>
+              <h4>Early Arrival — Beat the Crowds</h4>
+              <p>Depart Opal Sands by 5:30 AM to arrive when gates open. Park at Silver Lot ($10). First tee times begin ~7:35 AM.</p>
+              <span class="category-tag tag-transport">Transport</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Thu" data-name="Watch Featured Groups (Morning Wave)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">8:00 – 11:00 AM</span>
+              <h4>Watch Morning Featured Groups</h4>
+              <p>Catch Schauffele, Hovland, and Thomas in early-round action. Position near the 1st tee or follow your favorite group.</p>
+              <span class="category-tag tag-golf">Golf</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Thu" data-name="Casamigos Tequila Bar (14th Fairway)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">Midday</span>
+              <h4>Casamigos Tequila Bar</h4>
+              <p>Mid-round margarita break along the 14th fairway. Open to all ticketholders.</p>
+              <span class="category-tag tag-food">Food & Drink</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Thu" data-name="Snake Pit Viewing (Holes 16–18)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">2:00 – 6:00 PM</span>
+              <h4>Snake Pit Afternoon Viewing</h4>
+              <p>Camp out near holes 16–18 for the dramatic closing stretch. Bleachers fill fast — arrive by 1:30 PM.</p>
+              <span class="category-tag tag-golf">Golf</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Thu" data-name="Dinner at Packard's Steakhouse" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">Evening</span>
+              <h4>Dinner at Packard's Steakhouse</h4>
+              <p>Upscale post-round dinner at Innisbrook. Named for the course architect. Reservations strongly recommended.</p>
+              <span class="category-tag tag-food">Food & Drink</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FRIDAY -->
+      <div class="planner-day">
+        <div class="planner-day-header">
+          <h3>Friday — Round 2 (Cut Day)</h3>
+          <span class="date">March 20</span>
+        </div>
+        <div class="planner-items">
+          <div class="planner-item" data-day="Fri" data-name="Arrive for Afternoon Wave" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">12:00 PM</span>
+              <h4>Arrive for Afternoon Wave</h4>
+              <p>Sleep in and arrive for the afternoon groups. Less traffic, and the drama heats up as players fight to make the cut.</p>
+              <span class="category-tag tag-transport">Transport</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Fri" data-name="Owl's Nest Experience (12th/13th)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">1:00 – 5:00 PM</span>
+              <h4>Hooters Owl's Nest</h4>
+              <p>All-inclusive wings, beer & seltzer with elevated views of the 12th green and 13th tee. Separate ticket required.</p>
+              <span class="category-tag tag-hospitality">Hospitality</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Fri" data-name="Cabot Deck Cheese & Wine (13th Green)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">Afternoon</span>
+              <h4>Cabot Deck — Cheese & Wine</h4>
+              <p>New location with 13th green views. Complimentary cheese samples and beverage concession. Relaxed vibe.</p>
+              <span class="category-tag tag-food">Food & Drink</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Fri" data-name="Famous Tate Fan Seating (18th)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">3:00 – 6:00 PM</span>
+              <h4>Famous Tate Fan Seating</h4>
+              <p>High-energy bleachers near the 18th hole. The loudest, most electric spot on the course for closing action.</p>
+              <span class="category-tag tag-golf">Golf</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Fri" data-name="Post-Round Beach Sunset at Opal Sands" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">6:30 PM</span>
+              <h4>Sunset at Opal Sands</h4>
+              <p>Head back to Clearwater Beach for a sunset cocktail. Decompress after a full day of tournament action.</p>
+              <span class="category-tag tag-entertainment">Leisure</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SATURDAY -->
+      <div class="planner-day">
+        <div class="planner-day-header">
+          <h3>Saturday — Moving Day + Concert</h3>
+          <span class="date">March 21</span>
+        </div>
+        <div class="planner-items">
+          <div class="planner-item" data-day="Sat" data-name="Full Day Arrival (7:00 AM)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">7:00 AM</span>
+              <h4>Full Day — Arrive Early</h4>
+              <p>Saturday is the biggest day. Pre-purchase parking and depart by 5:45 AM. Moving Day reshuffles the leaderboard.</p>
+              <span class="category-tag tag-transport">Transport</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Sat" data-name="Follow the Leaders (Featured Groups)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">10:00 AM – 2:00 PM</span>
+              <h4>Follow the Leaders</h4>
+              <p>Moving Day is where contenders separate. Follow the top groups and watch momentum shifts in real time.</p>
+              <span class="category-tag tag-golf">Golf</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Sat" data-name="Frenchy's Pool Party (near 18th)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">Afternoon</span>
+              <h4>Frenchy's Pool Party</h4>
+              <p>Clearwater Beach's own Frenchy's brings a laid-back coastal party vibe near the 18th. Food and drinks for purchase.</p>
+              <span class="category-tag tag-food">Food & Drink</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Sat" data-name="Be Bright Mural Experience" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">Anytime</span>
+              <h4>Be Bright by Valspar Experience</h4>
+              <p>Vibrant mural photo ops near the 16th tee. Color Scouts roam the course rewarding the most colorful fans with prizes.</p>
+              <span class="category-tag tag-entertainment">Entertainment</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Sat" data-name="Valspar LIVE Concert — Lee Brice & Tyler Hubbard" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">5:00 PM lawn · 6:30 – 8:30 PM show</span>
+              <h4>Valspar LIVE Concert 🎵</h4>
+              <p>Lee Brice & Tyler Hubbard on the Osprey Driving Range. Lawn seating is first-come. Bring a PGA-approved chair or blanket.</p>
+              <span class="category-tag tag-entertainment">Entertainment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUNDAY -->
+      <div class="planner-day">
+        <div class="planner-day-header">
+          <h3>Sunday — Final Round</h3>
+          <span class="date">March 22</span>
+        </div>
+        <div class="planner-items">
+          <div class="planner-item" data-day="Sun" data-name="Morning Arrival — Championship Sunday" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">8:00 AM</span>
+              <h4>Championship Sunday Arrival</h4>
+              <p>The final round. Arrive early to secure your spot. Watch from the practice range to see players warm up under pressure.</p>
+              <span class="category-tag tag-transport">Transport</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Sun" data-name="25th Anniversary Past Champions Meet & Greet" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">11:00 AM</span>
+              <h4>Past Champions Meet & Greet</h4>
+              <p>Special 25th anniversary celebration with past Valspar champions. Don't miss this once-in-25-years event.</p>
+              <span class="category-tag tag-entertainment">Entertainment</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Sun" data-name="Josh Cellars Wine Deck (Afternoon)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">1:00 – 4:00 PM</span>
+              <h4>Josh Cellars Wine Deck</h4>
+              <p>Curated wines in a refined outdoor setting. A calmer alternative to the beer bars as the tension builds.</p>
+              <span class="category-tag tag-food">Food & Drink</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Sun" data-name="Snake Pit Final Holes (16–18)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">3:00 – 6:00 PM</span>
+              <h4>Snake Pit — The Finale</h4>
+              <p>This is it. The last three holes will decide the champion. NBC/Peacock coverage goes live at 3 PM. Electric atmosphere.</p>
+              <span class="category-tag tag-golf">Golf</span>
+            </div>
+          </div>
+          <div class="planner-item" data-day="Sun" data-name="Champions Celebration (Post-Final Round)" onclick="toggleItem(this)">
+            <div class="planner-check"></div>
+            <div class="planner-item-content">
+              <span class="time">~6:00 PM</span>
+              <h4>Champions Celebration</h4>
+              <p>Stay for the trophy presentation and 25th anniversary celebration after the final putt drops. A perfect cap to the weekend.</p>
+              <span class="category-tag tag-entertainment">Entertainment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ITINERARY SUMMARY -->
+    <div class="itinerary-summary" id="itinerarySummary">
+      <h3>🗓️ Your Valspar Weekend Itinerary</h3>
+      <div class="itinerary-list" id="itineraryList"></div>
+      <div class="itinerary-actions">
+        <button class="btn-itinerary btn-primary" onclick="copyItinerary()">📋 Copy to Clipboard</button>
+        <button class="btn-itinerary btn-secondary" onclick="clearAll()">Clear All</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QR CODE PLACEHOLDER -->
+<section class="qr-section">
+  <h3>Scan for This Guide</h3>
+  <div class="qr-box">QR Code Here</div>
+  <p>Point your phone camera here to save this concierge guide to your device for on-course reference.</p>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p class="footer-brand">Opal Sands Resort · Clearwater Beach, Florida</p>
+  <p>Concierge-curated guide to the 2026 Valspar Championship. For reservations, transportation, or additional recommendations, please contact the Guest Experience team.</p>
+  <p style="margin-top:0.75rem; color:rgba(255,255,255,0.3); font-size:0.7rem;">Not affiliated with the PGA Tour or Valspar Championship. Information compiled for guest convenience. All ticket, parking, and event details are subject to change — verify at valsparchampionship.com.</p>
+</footer>
+
+<script>
+function toggleItem(el) {
+  el.classList.toggle('selected');
+  updateSummary();
+}
+
+function updateSummary() {
+  const selected = document.querySelectorAll('.planner-item.selected');
+  const summary = document.getElementById('itinerarySummary');
+  const list = document.getElementById('itineraryList');
+
+  if (selected.length === 0) {
+    summary.classList.remove('visible');
+    return;
+  }
+
+  summary.classList.add('visible');
+  list.innerHTML = '';
+
+  const dayOrder = ['Thu', 'Fri', 'Sat', 'Sun'];
+  const items = Array.from(selected).sort((a, b) => {
+    return dayOrder.indexOf(a.dataset.day) - dayOrder.indexOf(b.dataset.day);
+  });
+
+  items.forEach(item => {
+    const div = document.createElement('div');
+    div.className = 'itin-item';
+    div.innerHTML = `<span class="itin-day">${item.dataset.day}</span><span class="itin-name">${item.dataset.name}</span>`;
+    list.appendChild(div);
+  });
+}
+
+function copyItinerary() {
+  const selected = document.querySelectorAll('.planner-item.selected');
+  const dayOrder = ['Thu', 'Fri', 'Sat', 'Sun'];
+  const items = Array.from(selected).sort((a, b) => {
+    return dayOrder.indexOf(a.dataset.day) - dayOrder.indexOf(b.dataset.day);
+  });
+
+  let text = '🐍 MY VALSPAR CHAMPIONSHIP 2026 WEEKEND\n';
+  text += 'Curated by Opal Sands Resort Concierge\n';
+  text += '━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n';
+
+  let currentDay = '';
+  items.forEach(item => {
+    if (item.dataset.day !== currentDay) {
+      currentDay = item.dataset.day;
+      const dayNames = { Thu: 'THURSDAY — March 19', Fri: 'FRIDAY — March 20', Sat: 'SATURDAY — March 21', Sun: 'SUNDAY — March 22' };
+      text += `\n📅 ${dayNames[currentDay]}\n`;
+    }
+    text += `  • ${item.dataset.name}\n`;
+  });
+
+  text += '\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n';
+  text += '📍 Innisbrook Resort, Palm Harbor (~45 min – 1 hr from Opal Sands)\n';
+  text += '🎫 Tickets: valsparchampionship.com\n';
+
+  navigator.clipboard.writeText(text).then(() => {
+    const btn = document.querySelector('.btn-primary');
+    btn.textContent = '✅ Copied!';
+    setTimeout(() => btn.textContent = '📋 Copy to Clipboard', 2000);
+  });
+}
+
+function clearAll() {
+  document.querySelectorAll('.planner-item.selected').forEach(el => el.classList.remove('selected'));
+  updateSummary();
+}
+</script>
+
+</body>
+</html>
